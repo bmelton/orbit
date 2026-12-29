@@ -21,6 +21,7 @@
 - Colors, lettering and the ring logo as described in `parts.md`.
 - One-piece and quartered boards both offered. Drop-in walls with valley click
   stops.
+- License: MIT.
 
 ## Proposed, not yet confirmed
 
@@ -38,4 +39,4 @@
 - Storage. The walls nest, so the board may be its own tray with a lid.
 - Whether "Orbit" is already taken as a board game name.
 - A one-page rulebook.
-- A license for this repository.
+
